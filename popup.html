@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Firefox Profile Deck</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      min-width: 320px;
+      padding: 16px;
+      background: #f8f9fa;
+      color: #212529;
+      margin: 0;
+    }
+    
+    .header {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    
+    h1 {
+      margin: 0 0 12px 0;
+      font-size: 1.2em;
+      color: #1976d2;
+      font-weight: 600;
+    }
+    
+    .manage-btn {
+      width: 100%;
+      padding: 10px;
+      background: #28a745;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 0.95em;
+      font-weight: 500;
+      cursor: pointer;
+      margin-bottom: 16px;
+      transition: background-color 0.2s;
+    }
+    
+    .manage-btn:hover {
+      background: #218838;
+    }
+    
+    .profiles-container {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    
+    .profiles-header {
+      background: #f1f3f4;
+      padding: 12px 16px;
+      border-bottom: 1px solid #e0e0e0;
+      font-weight: 600;
+      font-size: 0.9em;
+      color: #5f6368;
+    }
+    
+    .profile-row {
+      display: flex;
+      align-items: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid #f0f0f0;
+      transition: background-color 0.2s;
+    }
+    
+    .profile-row:hover {
+      background: #f8f9fa;
+    }
+    
+    .profile-row:last-child {
+      border-bottom: none;
+    }
+    
+    .profile-name {
+      flex: 1;
+      font-size: 0.95em;
+      color: #333;
+      font-weight: 500;
+    }
+    
+    .launch-btn {
+      padding: 6px 16px;
+      background: #1976d2;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 0.85em;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+    
+    .launch-btn:hover {
+      background: #1565c0;
+    }
+    
+    .loading, .error, .empty {
+      text-align: center;
+      padding: 24px 16px;
+      color: #666;
+      font-style: italic;
+    }
+    
+    .error {
+      color: #dc3545;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Firefox Profile Deck</h1>
+    <button class="manage-btn" id="manage-profiles-btn">Gestionar Perfiles</button>
+  </div>
+  
+  <div class="profiles-container">
+    <div class="profiles-header">Perfiles Disponibles</div>
+    <div id="profiles-list">
+      <div class="loading">Cargando perfiles...</div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "firefox_profile_switcher_host",
+  "description": "Aplicación nativa para lanzar perfiles de Firefox",
+  "path": ".py",
+  "type": "stdio",
+  "allowed_extensions": [ "Firefox-Profile-Deck@yourdomain.com" ]
+}

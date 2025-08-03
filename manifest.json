@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "Firefox Profile Deck",
+  "version": "1.0",
+  "description": "Lanza perfiles de Firefox desde la barra de herramientas.",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "browser_action": {
+    "default_icon": {
+      "48": "icon.png"
+    },
+    "default_popup": "popup.html"
+  }
+}
